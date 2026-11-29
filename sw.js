@@ -1,7 +1,7 @@
 // メディカルチェック：電波がなくても画面を開けるようにする Service Worker
 // 画面の部品は「まず手元の控えを出し、裏で新しいものを取ってくる」。
 // Supabase への通信（データ・写真・ログイン）には手を出さない。
-const CACHE = "mc-20261129-1550";
+const CACHE = "mc-20261129-1627";
 const SHELL = ["./", "index.html", "config.js", "manifest.webmanifest", "icon-192.png", "icon-512.png",
   "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"];
 
